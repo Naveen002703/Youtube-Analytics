@@ -1,0 +1,105 @@
+/* ===== PAGE CONTAINER ===== */
+.chatbot-container {
+  padding: 30px;
+  color: white;
+}
+
+/* ===== HEADER ===== */
+.chatbot-header {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ===== CHAT BOX ===== */
+.chat-box {
+  background: rgba(20, 25, 50, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+
+  height: 60vh;
+  overflow-y: auto;
+
+  padding: 20px;
+  margin-bottom: 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ===== MESSAGE ===== */
+.message {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* USER MESSAGE */
+.user {
+  align-items: flex-end;
+}
+
+.user p {
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  padding: 10px 15px;
+  border-radius: 12px;
+  max-width: 60%;
+}
+
+/* BOT MESSAGE */
+.bot {
+  align-items: flex-start;
+}
+
+.bot p {
+  background: #1e293b;
+  padding: 10px 15px;
+  border-radius: 12px;
+  max-width: 60%;
+}
+
+/* ===== INPUT AREA ===== */
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+/* INPUT FIELD */
+.chat-input input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: #0f172a;
+  color: white;
+}
+
+/* SEND BUTTON */
+.chat-input button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  color: white;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-input button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+}
+
+/* SCROLLBAR */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 10px;
+}
